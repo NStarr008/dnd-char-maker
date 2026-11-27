@@ -23,7 +23,7 @@ def backend_race():
     return race_char
 
 def backend_stats(stren, intel, wis, dext, constit, charis):
-    stats_statement = print("So! Your Strength, Intelligence, Wisdom, Dexterity, Constitution and Charisma are: S| " + str(stren) + "|  I| " + str(intel) + "|  W|" + str(wis) + "|  D|" 
+    stats_statement = ("So! Your Strength, Intelligence, Wisdom, Dexterity, Constitution and Charisma are: S|" + str(stren) + "|  I|" + str(intel) + "|  W|" + str(wis) + "|  D|" 
     + str(dext) + "|  CON|" + str(constit) + "| CHA|" + str(charis) + "|")
     return stats_statement
 
